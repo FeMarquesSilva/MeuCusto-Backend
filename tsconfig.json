@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022", // Define a versão do JavaScript que será produzida.
+    "module": "CommonJS", // Define a forma do sistema de módulos. 
+    "rootDir": "./src", // Indica o local do código-fonte.
+    "outDir": "./dist", // Define onde ficará a versão compilada.
+    "strict": true, // Ativa verificações rigorosas do typeScript para indicar erros e não permitir falhas de tipagem.
+    "esModuleInterop": true, // Melhora a compatibilidade entre módulos facilitando as importações.
+    "skipLibCheck": true, // Pula a verificação dos dos tipos das bibliotecas importadas no projeto, melhora compilação.
+    "experimentalDecorators": true, // Permite usar decoratos, como entidades mapeadas.
+    "emitDecoratorMetadata": true // Faz o typeScript gerar informações sobre os tipos das propriedades.
+  }
+}

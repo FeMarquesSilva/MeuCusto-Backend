@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente
+.env
+
+# Banco SQLite
+/database
+
+# Build do TypeScript
+dist/
+
+# Logs
+*.log
+npm-debug.log*
